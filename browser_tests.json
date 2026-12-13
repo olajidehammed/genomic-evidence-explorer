@@ -1,0 +1,54 @@
+[
+  {
+    "check": "pilot HBB loaded",
+    "passed": true
+  },
+  {
+    "check": "HbS evidence visible",
+    "passed": true
+  },
+  {
+    "check": "Hb G-Makassar distinct",
+    "passed": true
+  },
+  {
+    "check": "no invented frequency for fourth allele",
+    "passed": true
+  },
+  {
+    "check": "unmatched pilot allele withheld",
+    "passed": true
+  },
+  {
+    "check": "benchmark example loaded",
+    "passed": true
+  },
+  {
+    "check": "unmatched alternative does not inherit classification",
+    "passed": true
+  },
+  {
+    "check": "exact alternative evidence available",
+    "passed": true
+  },
+  {
+    "check": "benchmark condition limitation shown",
+    "passed": true
+  },
+  {
+    "check": "unknown ID handled",
+    "passed": true
+  },
+  {
+    "check": "mobile no horizontal page overflow",
+    "passed": true
+  },
+  {
+    "check": "no network calls",
+    "passed": true
+  },
+  {
+    "check": "no JavaScript errors",
+    "passed": true
+  }
+]
