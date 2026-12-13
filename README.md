@@ -38,5 +38,5 @@ Source data retain their original terms and potential third-party rights. See [E
 
 ## Development and attribution
 
-Maintained by Olajide Hammed Abolade. Developed with AI coding assistance, with live data retrieval, benchmark execution and device testing by the project owner. Software licensing and third-party data redistribution review remain pending; no license is implied by public visibility.
+Maintained by Olajide Hammed Abolade. Software licensing and third-party data redistribution review remain pending; no license is implied by public visibility.
 
