@@ -1,0 +1,16 @@
+{
+  "raw_identifiers": 1000,
+  "reference_associations": 1102,
+  "recovered": 1027,
+  "candidate_pairs": 1554,
+  "nonconcordant": 527,
+  "population_rows": 10784,
+  "pilot_condition_rows": 43,
+  "population_status": {
+    "population_not_returned": 8640,
+    "zero_complete_panel": 1655,
+    "explicit": 485,
+    "invalid_panel": 4
+  },
+  "script_checksum_matches": true
+}
