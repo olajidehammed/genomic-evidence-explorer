@@ -15,3 +15,6 @@ Source attribution and policies:
 BCFtools and other external dependencies retain their own licenses. No endorsement by any of the source providers is implied.
 
 This research software is not clinically validated and is not intended for diagnosis, treatment or individual medical decisions. Third-party redistribution permissions must be confirmed independently before further archiving or redistribution. Retain the source attribution and provenance records.
+
+## Additional source records in raw API responses
+The archived Ensembl benchmark responses also contain population records with the source prefixes gnomADe, gnomADg, ALFA, TOPMed, GGVP, ESP6500 and GEM-J, beyond the 1000 Genomes panels used in the analysis. Their dataset-specific redistribution conditions have not yet been verified. Do not trigger a permanent archival release until this review is complete or the additional raw records are excluded from a separately validated release package.
