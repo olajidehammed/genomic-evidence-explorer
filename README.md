@@ -1,4 +1,8 @@
-# Genomic Evidence Explorer | CPM v0.1.0 release candidate
+# Genomic Evidence Explorer | CPM v0.1.0
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25172746.svg)](https://doi.org/10.5281/zenodo.25172746)
+
+**Published curated research release:** [Zenodo, 14 December 2026](https://doi.org/10.5281/zenodo.25172746). The DOI identifies the separately curated archive, not the complete GitHub working tree.
 
 An offline, frozen-data research and educational explorer and reproducible cross-database concordance audit. Not for diagnosis, medical decisions or individual risk prediction. The snapshot includes 1,000 benchmark rsIDs and three separate pilot rsIDs. There are no runtime API calls; source links need internet.
 
@@ -34,4 +38,8 @@ Only eligible autosomal biallelic SNV reference rows from the dated VCF and forw
 - Source data retain their original terms and potential third-party rights; no project software license would relicense them.
 
 ## Release status
-The source files and benchmark archives are publicly available in this repository. No formal GitHub release or DOI has been issued. Maintained by Olajide Hammed Abolade, with AI-assisted software development and live data retrieval, benchmark execution and device testing by the project owner. Original project software is licensed under the [MIT License](LICENSE). Third-party genomic data and embedded source material retain their applicable terms; see [DATA_LICENSES.md](DATA_LICENSES.md). Third-party redistribution review remains a separate requirement before permanent archiving. The conference submission draft is maintained separately and is not part of this repository.
+The source files and benchmark archives are publicly available in this repository. The curated software archive was published on Zenodo on 14 December 2026 (DOI: [10.5281/zenodo.25172746](https://doi.org/10.5281/zenodo.25172746)). A formal GitHub release is separate and has not been created. Maintained by Olajide Hammed Abolade, with AI-assisted software development and live data retrieval, benchmark execution and device testing by the project owner. Original project software is licensed under the [MIT License](LICENSE). Third-party genomic data and embedded source material retain their applicable terms; see [DATA_LICENSES.md](DATA_LICENSES.md). The Zenodo archive excludes unused third-party population records; the raw GitHub archives retain additional source data subject to their own terms. Do not automatically archive the full working tree. The conference submission draft is maintained separately and is not part of this repository.
+
+## Cite this software
+
+Olajide, H. A. (2026). *Genomic Evidence Explorer: Curated Research Release* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25172746
