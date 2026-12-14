@@ -1,12 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Genomic Evidence Explorer"
+title: "Genomic Evidence Explorer: Curated Research Release"
 type: software
 authors:
   - family-names: Olajide
     given-names: Hammed Abolade
     orcid: "https://orcid.org/0009-0008-9834-7358"
 version: 0.1.0
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25172746
+url: "https://doi.org/10.5281/zenodo.25172746"
 license: MIT
 repository-code: "https://github.com/olajidehammed/genomic-evidence-explorer"
 abstract: "A reproducible computational framework and frozen-data offline research interface for allele-specific ClinVar-Ensembl concordance auditing and population frequency analysis. Intended for research and education, not clinical diagnosis or individual medical decisions."
