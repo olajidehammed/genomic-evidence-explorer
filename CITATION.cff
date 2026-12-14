@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Genomic Evidence Explorer"
+type: software
+authors:
+  - family-names: Olajide
+    given-names: Hammed Abolade
+    orcid: "https://orcid.org/0009-0008-9834-7358"
+version: 0.1.0
+repository-code: "https://github.com/olajidehammed/genomic-evidence-explorer"
+abstract: "A reproducible computational framework and frozen-data offline research interface for allele-specific ClinVar-Ensembl concordance auditing and population frequency analysis. Intended for research and education, not clinical diagnosis or individual medical decisions."
+keywords:
+  - computational genomics
+  - precision medicine
+  - bioinformatics
+  - variant annotation
+  - population genetics
+  - reproducible research
