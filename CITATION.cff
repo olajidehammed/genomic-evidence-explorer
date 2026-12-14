@@ -7,6 +7,7 @@ authors:
     given-names: Hammed Abolade
     orcid: "https://orcid.org/0009-0008-9834-7358"
 version: 0.1.0
+license: MIT
 repository-code: "https://github.com/olajidehammed/genomic-evidence-explorer"
 abstract: "A reproducible computational framework and frozen-data offline research interface for allele-specific ClinVar-Ensembl concordance auditing and population frequency analysis. Intended for research and education, not clinical diagnosis or individual medical decisions."
 keywords:
